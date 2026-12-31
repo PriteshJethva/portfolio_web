@@ -2,15 +2,6 @@
 
 Responsive React and Vite portfolio with an animated editorial layout, project showcase, interactive skill filters, experience placeholders, playground experiment, and contact form.
 
-## Run locally
-
-```sh
-npm install
-npm run dev
-```
-
-Create a production build with `npm run build` and preview it with `npm run preview`.
-
 ## Personalize before publishing
 
 - Project descriptions, links, education, training, skills, and public contact details are based on the existing portfolio reference.
