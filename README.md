@@ -1,13 +1,20 @@
-💼 Personal Portfolio Website 🚀 Overview
+# Pritesh Jethva — Portfolio
 
-This is my personal portfolio website showcasing my projects, technical skills, and development experience. It also includes a direct resume download feature for easy access.
+Responsive React and Vite portfolio with an animated editorial layout, project showcase, interactive skill filters, experience placeholders, playground experiment, and contact form.
 
-🔗 Live Demo 👉 https://portfolio-web-three-dun.vercel.app
+## Run locally
 
-🛠️ Tech Stack Frontend: HTML, CSS, JavaScript, React Backend: Node.js, Express (if used) Tools: Git, GitHub, VS Code
+```sh
+npm install
+npm run dev
+```
 
-✨ Features Responsive design (mobile + desktop) Project showcase section Contact form / social links Direct resume download integration Clean UI/UX
+Create a production build with `npm run build` and preview it with `npm run preview`.
 
-🧑‍💻 Author
+## Personalize before publishing
 
-Pritesh Jethva
+- Project descriptions, links, education, training, skills, and public contact details are based on the existing portfolio reference.
+- Replace the CSS product preview mockups with real screenshots if you have them.
+- The contact form uses `mailto:` to open the visitor’s email app; connect an email service or backend if you want submissions handled on the site.
+
+The site respects reduced-motion preferences. The abstract 3D-like visuals are CSS rendered to keep the first load lightweight.
